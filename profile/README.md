@@ -2,7 +2,7 @@
 
 A sample online store split into 16 repos, so you can see what [Khipufy](https://github.com/davidcasr/khipufy) finds in a company's code. **It is not a real company.**
 
-**[Open the live demo](https://preview-bstv--khipufy.amplify.app/app/demo)**, no account needed.
+**[Open the live demo](https://www.khipufy.com/app/demo)**, no account needed.
 
 ## What to look for
 
@@ -28,6 +28,6 @@ Each repo has a `NOTICE` file with the details. Not affiliated with or endorsed 
 
 ## En español
 
-Una tienda en línea de ejemplo, repartida en 16 repos, para mostrar lo que [Khipufy](https://github.com/davidcasr/khipufy) encuentra en el código de una empresa. **No es una empresa real.** [Abre la demo en vivo](https://preview-bstv--khipufy.amplify.app/app/demo), sin registro.
+Una tienda en línea de ejemplo, repartida en 16 repos, para mostrar lo que [Khipufy](https://github.com/davidcasr/khipufy) encuentra en el código de una empresa. **No es una empresa real.** [Abre la demo en vivo](https://www.khipufy.com/app/demo), sin registro.
 
 Empieza por `legacy-backoffice`: lee y escribe directo en tablas de `accounting` y `product-catalog`, sin pasar por esos servicios.
